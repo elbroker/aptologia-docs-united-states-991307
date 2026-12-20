@@ -1,0 +1,11 @@
+# Gold Cup Ct, Pace, FL 32571: Homes & Values
+
+> 18 homes on Gold Cup Ct, Pace, FL 32571. Median assessed value: $320,056. Built between 2010 and 2012.
+
+## Key figures
+
+1. 18 homes on Gold Cup Ct, Pace, FL 32571. Median assessed value: $320,056. Built between 2010 and 2012.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/32571/gold-cup-ct](https://www.aptologia.com/us/home/fl/32571/gold-cup-ct)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
